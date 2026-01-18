@@ -93,3 +93,33 @@ memory_stats_t get_ram_stats(void) {
 
     return stats;
 }
+
+drive_capacity_stats_t get_drive_stats(void) {
+    drive_capacity_stats_t stats = {0};
+
+    return stats;
+}
+
+disk_io_stats_t get_disk_io_stats(void) {
+    disk_io_stats_t stats = {0};
+    
+    return stats;
+}
+
+gpu_stats_t get_gpu_stats(void) {
+    gpu_stats_t stats;
+
+    return stats;
+}
+
+network_stats_t get_net_stats(void) {
+    network_stats_t stats;
+
+    return stats;
+}
+
+system_stats_t get_sys_stats(void) {
+    system_stats_t stats;
+
+    return stats;
+}

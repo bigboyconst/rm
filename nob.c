@@ -8,8 +8,8 @@ Cmd cmd = {0};
 
 int main(int argc, char** argv) {
     NOB_GO_REBUILD_URSELF(argc, argv);
-
-    cmd_append(&cmd, "gcc", "-o", "rm");
+    
+    cmd_append(&cmd, "gcc", "-o", "rsrcmgr");
     cmd_append(&cmd, "-Wall", "-Wextra", "-ggdb");
 
     // Sources
