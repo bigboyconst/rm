@@ -26,7 +26,7 @@ byte_size_t bytes_to_best_unit(uint64_t bytes) {
 }
 
 void print_cpu_stats(cpu_stats_t stats) {
-    printf("----------CPU----------\n");
+    printf("---------------CPU---------------\n");
     printf("CPU cores: %d\n", stats.core_count);
     for (int i = 0; i < stats.core_count; i++) {
         printf("cpu%-2d: %6.2f %%\n", i, stats.usage_percent[i]);
@@ -41,7 +41,7 @@ void print_ram_stats(memory_stats_t stats) {
     byte_size_t commit_total = bytes_to_best_unit(stats.commit_total_bytes);
     byte_size_t commit_limit = bytes_to_best_unit(stats.commit_limit_bytes);
 
-    printf("----------RAM----------\n");
+    printf("---------------RAM---------------\n");
     printf("Total memory     : %6.2f %s\n", total.value, total.unit);
     printf("Available memory : %6.2f %s\n", avail.value, avail.unit);
     printf("Used memory      : %6.2f %s\n", used.value, used.unit);
